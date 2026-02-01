@@ -3,7 +3,7 @@ import React from 'react'
 const HomeBottomText = () => {
   return (
     <div>
-      HomeBottomText
+      this is home bottom text to create some space
     </div>
   )
 }
